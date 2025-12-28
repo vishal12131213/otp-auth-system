@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Success</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2 style="color: green;">Success :)</h2>
+    <p id="msg"></p>
+
+    <a href="../login.html">
+        <button>Go to Login</button>
+    </a>
+</div>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+    document.getElementById("msg").innerText = params.get("msg");
+</script>
+
+</body>
+</html>

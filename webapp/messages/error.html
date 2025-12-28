@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Error</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2 style="color: red;">Error T-T</h2>
+    <p id="msg"></p>
+
+    <button onclick="history.back()">Go Back</button>
+</div>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+    document.getElementById("msg").innerText = params.get("msg");
+</script>
+
+</body>
+</html>
